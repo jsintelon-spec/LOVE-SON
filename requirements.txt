@@ -1,5 +1,6 @@
-streamlit
-yfinance
-pandas
-plotly
-supabase
+streamlit>=1.37
+yfinance>=0.2.54
+pandas>=2.0
+plotly>=5.20
+supabase>=2.10
+requests>=2.31
